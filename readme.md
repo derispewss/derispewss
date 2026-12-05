@@ -68,7 +68,7 @@ Research on how Indonesian slang normalization affects IndoBERT's cross-platform
   <a href="https://linkedin.com/in/deris-firmansyah">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.derispewsss.my.id/">
+  <a href="https://derispewsss.my.id">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:derisfirmansyah177@gmail.com">
